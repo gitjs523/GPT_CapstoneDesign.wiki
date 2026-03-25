@@ -13,7 +13,7 @@ SNOW (Smart Note Organizer for Web) 에서 적용되는 생성형 AI 기반 문�
 
 # 생성형 AI(qwen3:4b-q4_K_M)를 활용한 문서 기반 응답 생성 과정
 
-1. 문서 업로드
+## 1. 문서 업로드
 
 - 사용자가 PDF, PPT 등의 강의 자료를 업로드한다.
 
