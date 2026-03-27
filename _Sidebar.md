@@ -1,4 +1,4 @@
-## 주차별 주차별 진행 기록
+## 주차별 진행 기록
 
 - [Home](https://github.com/gitjs523/GPT_CapstoneDesign/wiki)
 - [1주차](https://github.com/gitjs523/GPT_CapstoneDesign/wiki/1%EC%A3%BC%EC%B0%A8-%3A-%ED%8C%80-%EA%B2%B0%EC%84%B1-%EB%B0%8F-%EC%A3%BC%EC%A0%9C-%ED%83%90%EC%83%89)
