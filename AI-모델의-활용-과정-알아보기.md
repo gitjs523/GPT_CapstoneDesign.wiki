@@ -105,7 +105,8 @@ embeddings = model.encode(sentences)
 * JSON 형태로 저장한다.
   
 ### 벡터 DB
-* 벡터 전용 DB로 FAISS, Pinecone, Chroma, Milvus 등이 있다.
+* 벡터 DB로는 Pinecone, Chroma, Milvus, FAISS 등이 있다.
+    * 단, FAISS 일반 DB랑 같이 사용해야한다.
 * 벡터를 JSON 형태의 데이터가 아닌 수학적 구조로 저장한다.
 * 벡터 DB를 이용하면 유사도 검색에 용이하다.
 
