@@ -11,4 +11,6 @@
 
 <li><h3><a href="https://github.com/gitjs523/GPT_CapstoneDesign/wiki/3%EC%A3%BC%EC%B0%A8">3주차</a></h3></li>
 
+<li><h3><a href="https://github.com/gitjs523/GPT_CapstoneDesign/wiki/4%EC%A3%BC%EC%B0%A8">4주차</a></h3></li>
+
 </ul>
