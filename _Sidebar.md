@@ -1,7 +1,7 @@
 
 # [Home](https://github.com/gitjs523/GPT_CapstoneDesign/wiki)
 
-## 주차별 진행 기록
+<h2>주차별 진행 기록</h2>
 
 <ul>
 
