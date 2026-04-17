@@ -1,5 +1,3 @@
-# [6주차] 백엔드 - Notebook/Document CRUD 및 문서 분석 파이프라인 구현
-
 ## 작업 개요
 
 - Notebook / Document CRUD API를 구현하고 소유권 체크를 연결했다.
