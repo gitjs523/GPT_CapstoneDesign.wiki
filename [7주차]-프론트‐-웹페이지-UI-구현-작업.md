@@ -2,6 +2,9 @@
 ## 작업 목적
   로그인 화면을 단순한 더미 페이지에서, 실제 인증 흐름으로 확장하기 쉬운 형태의 UI로 정리했다.
 
+<img width="430" height="585" alt="login2" src="https://github.com/user-attachments/assets/4b9bfd59-99a7-417d-b26e-5c1f3a8fc35c" />
+
+
 ### 1. 로그인/회원가입 UI 통합
 
   - 로그인과 회원가입을 하나의 인증 카드 안에서 탭으로 전환되도록 구성
@@ -87,6 +90,12 @@
 사용자가 문서 업로드 -> 요청 입력 -> 실행 -> 결과 확인 흐름을 한 화면에서 이해할 수 있도록 구조를 다듬었다.
 
   특히 입력/출력 중심 레이아웃, 문서 업로드 경험 단순화, 요청 기록 확인 기능을 중점적으로 반영했다.
+
+<img width="686" height="552" alt="index" src="https://github.com/user-attachments/assets/c9252986-016b-41bb-8e5d-31e542852f88" />
+
+
+<img width="780" height="565" alt="index2" src="https://github.com/user-attachments/assets/5e07d571-8202-453c-86f1-9e3f30024d98" />
+
 
 ## 주요 변경 사항
 
